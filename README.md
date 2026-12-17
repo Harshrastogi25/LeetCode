@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Harshrastogi25/LeetCode/tree/master/0001-two-sum) |
 | [0229-majority-element-ii](https://github.com/Harshrastogi25/LeetCode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Harshrastogi25/LeetCode/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Harshrastogi25/LeetCode/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Harshrastogi25/LeetCode/tree/master/0018-4sum) |
 | [0229-majority-element-ii](https://github.com/Harshrastogi25/LeetCode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/Harshrastogi25/LeetCode/tree/master/0242-valid-anagram) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Harshrastogi25/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Counting
 |  |
@@ -60,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/Harshrastogi25/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/Harshrastogi25/LeetCode/tree/master/0344-reverse-string) |
 | [0796-rotate-string](https://github.com/Harshrastogi25/LeetCode/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/Harshrastogi25/LeetCode/tree/master/1903-largest-odd-number-in-string) |

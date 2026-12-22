@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Harshrastogi25/LeetCode/tree/master/0018-4sum) |
 | [0152-maximum-product-subarray](https://github.com/Harshrastogi25/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0229-majority-element-ii](https://github.com/Harshrastogi25/LeetCode/tree/master/0229-majority-element-ii) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/Harshrastogi25/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Harshrastogi25/LeetCode/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Hash Table
 |  |
